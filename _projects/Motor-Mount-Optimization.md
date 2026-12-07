@@ -84,23 +84,23 @@ order: 2
 <div style="display: flex; flex-wrap: wrap; gap: 24px; margin: 24px 0;">
 
   <div style="flex: 1; min-width: 250px;">
-    <img src="{{ '/assets/images/motor_mount_linear_mesh.png' | relative_url }}"
-         alt="Linear SHELL181 discretization"
+    <img src="{{ '/assets/images/motor_mount_coarse_mesh.png' | relative_url }}"
+         alt="Coarse 5 mm shell mesh"
          style="width: 100%; height: auto;">
     <p style="font-size: 0.9em; margin-top: 8px;">
-      <strong>SHELL181 discretization.</strong> Linear elements
-      require finer meshes to resolve local stress gradients.
+      <strong>Coarse discretization (5 mm).</strong>
+      Initial mesh used to evaluate sensitivity to element size.
     </p>
   </div>
 
   <div style="flex: 1; min-width: 250px;">
-    <img src="{{ '/assets/images/motor_mount_quadratic_mesh.png' | relative_url }}"
-         alt="Quadratic SHELL281 discretization"
+    <img src="{{ '/assets/images/motor_mount_fine_mesh.png' | relative_url }}"
+         alt="Refined 1 mm SHELL281 mesh"
          style="width: 100%; height: auto;">
     <p style="font-size: 0.9em; margin-top: 8px;">
-      <strong>SHELL281 discretization.</strong> Midside nodes
-      improve displacement interpolation and curved geometry
-      representation.
+      <strong>Selected discretization (1 mm).</strong>
+      Quadrilateral-dominant quadratic SHELL281 mesh selected
+      based on stress convergence and computational efficiency.
     </p>
   </div>
 
