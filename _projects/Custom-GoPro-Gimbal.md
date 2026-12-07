@@ -226,9 +226,4 @@ order: 3
 
 <hr>
 
-<p>
-  <a href="{{ '/projects/' | relative_url }}">
-    &larr; Back to Projects
-  </a>
-</p>
 

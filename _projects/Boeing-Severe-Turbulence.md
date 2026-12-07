@@ -204,9 +204,3 @@ order: 1
 <p>This experience allowed me to apply structural dynamics, computational modeling, and signal processing methods to a practical aircraft structural integrity problem.</p>
 
 <hr>
-
-<p>
-  <a href="{{ '/projects/' | relative_url }}">
-    &larr; Back to Projects
-  </a>
-</p>
