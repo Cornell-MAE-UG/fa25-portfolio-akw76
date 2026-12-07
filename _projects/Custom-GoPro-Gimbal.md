@@ -4,7 +4,7 @@ title: Custom GoPro Gimbal for UAS
 description: Advanced CAD Project
 technologies: SolidWorks, 3D Printing and Prototyping
 image: /assets/images/Gimbal 9-28 4.PNG
-order: 2
+order: 3
 ---
 
 <div class="project-wide">

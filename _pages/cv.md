@@ -16,7 +16,7 @@ permalink: /cv/
 #### Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  GPA: 3.7/4.0 | Graduation: May 2027
+  GPA: 3.73/4.0 | Graduation: May 2027
 
 ---
 
