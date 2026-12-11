@@ -4,6 +4,8 @@ title: "MAE 4300 - Reflections on the Boeing 737 MAX crashes"
 permalink: /ethics/
 ---
 
+<div class="project-wide">
+
 ## Introduction
 
 The two Boeing 737 MAX crashes that killed 346 people in the late 2010s tarnished the reputation of one of the greatest and most iconic American companies. After diving deep into the root causes of the crashes, it becomes clear that they weren’t just caused by an engineering failure, but instead by ethical failures by many involved stakeholders that eventually led to the faulty MCAS software being certified and implemented on the new planes. As a former intern at Boeing Commercial Aviation who was a part of a 737 MAX team and worked every day with engineers who developed the MAX family, I also have a unique perspective on the company culture and how it may have contributed to the accidents. The Boeing 737 MAX accidents demonstrate the consequences of prioritizing commercial and corporate interests over ethical engineering responsibilities, public safety, and honesty.
