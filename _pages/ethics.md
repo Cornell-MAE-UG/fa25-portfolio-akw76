@@ -1,6 +1,5 @@
 ---
 layout: default
 title: MAE 4300 Reflection
-permalink: /cv/
+permalink: /ethics/
 ---
-Reflection/portfolio submission for mae 4300
