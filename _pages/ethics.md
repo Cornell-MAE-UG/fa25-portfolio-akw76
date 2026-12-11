@@ -1,16 +1,9 @@
 ---
-layout: single
+layout: default
 title: "MAE 4300 - Reflections on the Boeing 737 MAX crashes"
 permalink: /ethics/
 ---
-<style>
-.page__content {
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 0 20px;
-}
-</style>
+
 
 ## Introduction
 
