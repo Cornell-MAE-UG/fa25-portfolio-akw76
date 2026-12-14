@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "MAE 4272 - Wind Turbine Blade Design Project
+title: "MAE 4272 - Wind Turbine Blade Design Project"
 permalink: /bladedesign/
 ---
 
