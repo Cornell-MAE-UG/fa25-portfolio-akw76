@@ -9,7 +9,7 @@ permalink: /bladedesign/
 For this project, my team designed, manufactured, and experimentally tested a three-bladed, small-scale wind turbine rotor. Our objective was to maximize power extraction at a design wind speed of 5 m/s while satisfying geometric, structural, manufacturing, and operational constraints. The final blade design featured a NACA 4412 airfoil, a 6-inch span, a linear chord taper, and a variable pitch distribution along the span.
 
 <figure style="text-align: center;">
-  <img src="{{ '/images/windturbineblade.png' | relative_url }}"
+  <img src="{{ '/assets/images/windturbineblade.png' | relative_url }}"
        alt="Wind turbine blade CAD model"
        style="width: 75%;">
   <figcaption>CAD model of the final wind turbine blade.</figcaption>
